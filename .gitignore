@@ -1,0 +1,11 @@
+# never commit voice samples / personal audio
+*.wav
+*.mp3
+*.flac
+*.ogg
+# logs, caches, envs
+*.log
+cloudflared
+__pycache__/
+*.pyc
+.DS_Store
